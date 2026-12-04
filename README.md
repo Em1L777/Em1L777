@@ -24,6 +24,16 @@ My approach combines **clean development practices** with **strong design sense*
 
 ---
 
+📊 GitHub Activity
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Em1L777&theme=transparent&hide_border=true&background=00000000&ring=00F2FE&fire=FFD200&currStreakLabel=00F2FE&sideLabels=ffffff&currStreakNum=ffffff&sideNums=ffffff&dates=888888" width="70%" />
+</p>
+
+
+
+
+
 ## 🛠 Tech Stack
 
 <p align="center">
