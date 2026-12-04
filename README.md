@@ -1,13 +1,13 @@
 <!-- PROFILE BANNER -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:f7971e,100:ffd200,100:00f2fe&height=200&section=header&text=Emil%20|%20Frontend%20Developer&fontSize=40&fontColor=ffffff&animation=fadeIn"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:f7971e,100:ffd200,100:00f2fe&height=200&section=header&text=Emil%20|%20Software%20Engineer&fontSize=40&fontColor=ffffff&animation=fadeIn"/>
 </p>
 
 <h1 align="center">Hi 👋 I'm Emil</h1>
 
 <p align="center">
-Frontend Developer • UI / UX Focused • Building Modern Web Apps
+Software Engineer • UI / UX Focused • Building Modern Web Apps
 </p>
 
 ---
